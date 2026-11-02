@@ -17,7 +17,7 @@ Work in progress.
 | Manual search (dot product, top 3) | `search.py` | Done |
 | Vector store (Chroma): index the chunks | `index.py` | Done |
 | Query the vector store (top 3) | `query.py` | Done |
-| Prompt + answer with retrieved chunks | | Next |
+| Prompt + answer with retrieved chunks | `rag.py` | Working, prompt still being tuned |
 
 ## How it works so far
 
@@ -33,7 +33,9 @@ Work in progress.
 
 **index.py** stores the chunks in a Chroma vector database (`chroma_db/`, not tracked in git), so they are embedded once instead of on every search. Each chunk is saved with its id, text, BGE-M3 vector and metadata (language and source URL). The collection uses cosine distance instead of Chroma's default squared Euclidean distance, and is written with `upsert`, so running the script again updates existing chunks instead of duplicating them.
 
-**query.py** opens the stored collection, embeds only the question ("I never received my order") and asks Chroma for the 3 closest chunks, printing each chunk id and its distance.
+**query.py** opens the stored collection, embeds only the question ("I never received my order") and asks Chroma for the 3 closest chunks in the chosen language, printing each chunk id and its distance. The language is set by hand for now and is applied as a metadata filter, so the top results are not filled with translations of the same text.
+
+**rag.py** is the full pipeline. It retrieves the 3 closest chunks in the question's language the same way as `query.py`, pastes them into a prompt together with the question, sends the prompt to Llama 3.2 1B and prints the answer, followed by the id and distance of each chunk used.
 
 ## Setup
 
@@ -67,12 +69,19 @@ python search.py
 python index.py
 python query.py
 python baseline.py
+python rag.py
 ```
 
 Everything runs on CPU. The first call after starting Ollama can take around 30 seconds while a model loads, and embedding all chunks in `search.py` or `index.py` takes one to three minutes.
 
+## Known issues
+
+- Some scraped text is page layout, not content. The heading "Still need help?" appears 13 times on the page and ends up in 69 of the 151 chunks (25 start with it), in all four languages. The page's help form (its questions and answer buttons, such as "What went wrong?" and "My order hasn't arrived") is scraped too, in en_5, en_6, pt_7, es_7 and it_7. This adds noise to search results and to the context given to the model. To address during the chunking experiments.
+- The model handles the "say you don't know" instruction badly. With the line "If the answer is not in the context, say that you don't know." in the prompt, it refused a question whose answer was in the retrieved chunks: 0 of 10 answers mentioned the 30-day delivery rule (5 runs each in English and Portuguese). Without the line, all 10 mentioned it and 7 were fully correct when read by hand. However, on three questions the page cannot answer (5 runs each in English and Portuguese), it refused in only 6 of 30 runs and sometimes invented facts, such as a fine for late delivery. The line is currently removed from `rag.py` while better wording is tested, so its answers can be unreliable.
+
 ## Next steps
 
-- Build the prompt from the retrieved chunks and the question, and get the answer from Llama.
-- Use the language metadata to filter results by language.
+- Test new wordings of the "say you don't know" instruction on questions the page can and cannot answer.
+- Compare the RAG answers with `baseline.py`.
+- Detect the question's language automatically instead of setting it by hand.
 - Later: build a small test set of questions and compare chunking methods.

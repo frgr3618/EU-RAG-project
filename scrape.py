@@ -9,6 +9,8 @@ for lang in langs:
     data = reply.text
     soup = BeautifulSoup(data, "html.parser") #parsing the html just retrieved of main article
     main_art_box = soup.find(id="main-article") #finds wanted html tag part
+    #known issue: main-article also holds the "Still need help?" boxes and the help form,
+    #so they get scraped as content too (see Known issues in README.md)
     l = main_art_box.find_all(["h2", "h3", "h4", "p", "li"]) #cleaning the parsing
     final_text = ""
     for block in l:

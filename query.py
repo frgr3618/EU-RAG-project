@@ -14,11 +14,13 @@ reply_question = requests.post(url, json=order)
 question = reply_question.json()
 question_vector = question["embeddings"][0]
 
-#search the database and find the 3 most likely matches
-result = collection.query(query_embeddings=[question_vector], n_results=3)
+#search the database and find the 3 most likely matches according to lang
+lang = "en"
+result = collection.query(query_embeddings=[question_vector], n_results=3, where={"lang":lang})
 
 #every field comes back as a list of lists based on the number of questions
 #1 question -> look for position [0]
 
 for ids, distance in zip(result["ids"][0], result["distances"][0]):
     print(ids, distance) #chunk number and its score
+    
