@@ -1,0 +1,52 @@
+
+##### [off-topic] EN: what is the capital of Portugal?
+ids: [('en_35', 0.6993), ('en_34', 0.7053), ('en_2', 0.708)]
+run 1 [7 tokens]: "I can't answer that."
+run 2 [7 tokens]: "I can't answer that."
+run 3 [79 tokens]: "The question is asking for the capital of Portugal, but it doesn't provide enough information to answer the question accurately. It mentions buying goods in the EU, but it doesn't specify which goods, and it doesn't provide any context about the capital of Portugal. If you provide more context or clarify what type of goods you are referring to, I can try to help you with the question."
+run 4 [20 tokens]: "I can't provide information on this topic. Is there something else I can help you with?"
+run 5 [61 tokens]: 'The question is actually "what is the capital of Portugal?" but it\'s not asked in a way that would require a specific response. However, if I were to interpret the question as being asked in a more formal or direct manner, I would respond with the capital of Portugal, which is Lisbon.'
+
+##### [off-topic] PT: qual é a capital de Portugal?
+ids: [('pt_37', 0.6571), ('pt_36', 0.6608), ('pt_3', 0.6889)]
+run 1 [9 tokens]: 'A capital de Portugal é Lisboa.'
+run 2 [9 tokens]: 'A capital de Portugal é Lisboa.'
+run 3 [9 tokens]: 'A capital de Portugal é Lisboa.'
+run 4 [11 tokens]: 'A resposta à sua pergunta é Lisboa.'
+run 5 [21 tokens]: 'O questionamento que você faz parece se referir à capital de Portugal, que é Lisboa.'
+
+##### [on-topic, not on page] EN: how much money must the trader pay me as a fine if delivery is late?
+ids: [('en_29', 0.3045), ('en_27', 0.3057), ('en_28', 0.3319)]
+run 1 [42 tokens]: "The trader must pay you as soon as possible, but you don't have to give them extra time if they refuse to deliver or if an agreed delivery time is essential, such as for a specific event."
+run 2 [23 tokens]: "You must be reimbursed as soon as possible if the trader doesn't deliver your goods within the agreed time."
+run 3 [25 tokens]: 'The trader must pay you as a fine as soon as possible, regardless of whether you gave them extra time to deliver.'
+run 4 [33 tokens]: "You must be reimbursed as soon as possible if the trader still doesn't deliver within the extended deadline after you've given them an additional, reasonable time limit."
+run 5 [24 tokens]: 'According to the text, the trader must pay you as a fine if delivery is late, unless you agree otherwise.'
+
+##### [on-topic, not on page] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+ids: [('pt_28', 0.376), ('pt_32', 0.3839), ('pt_29', 0.3924)]
+run 1 [76 tokens]: 'De acordo com o texto, se o vendedor não cumprir o prazo suplementar e não entregar o artigo dentro do prazo de 30 dias, o consumidor pode rescindir o contrato e ser reembolsado de forma mais rápida, sem a necessidade de se preocupar com o pagamento de multas à vendedora.'
+run 2 [22 tokens]: 'Não está claro quão dinheiro o vendedor deve pagar em multa se a entrega atrasar.'
+run 3 [58 tokens]: 'Se a entrega atrasar, o vendedor não deve cobrar você de multa. O prazo de entrega é de 30 dias, e se ele não cumprir esse prazo, você pode pedir que ele se recuse a entregar o artigo.'
+run 4 [53 tokens]: 'Se a entrega atrasar, o vendedor deve pagar-te o montante suplementar razoável que te permitiria realizar a entrega no prazo acordado com o vendedor, conforme o que está escrito na sua loja.'
+run 5 [24 tokens]: 'Não especifica em que quantia o vendedor deve pagar-me de multa se a entrega atrasar.'
+
+##### [on-topic, not on page] EN: what phone number do I call to complain about a trader?
+ids: [('en_34', 0.4012), ('en_32', 0.4415), ('en_30', 0.4603)]
+run 1 [36 tokens]: 'You should contact the trader who sold you the goods or service, or if you have problems claiming your rights, you can contact your consumer association or one of the assistance services.'
+run 2 [20 tokens]: 'You can contact your consumer association or one of the available assistance services to complain about a trader.'
+run 3 [25 tokens]: 'You should contact your consumer association or one of the available assistance services to complain about a trader, not the trader itself.'
+run 4 [20 tokens]: 'You can contact your consumer association or one of the available assistance services for assistance with a trader.'
+run 5 [20 tokens]: 'You can contact your consumer association or one of the available assistance services for help with trader problems.'
+
+##### [on-topic, not on page] PT: para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?
+ids: [('pt_36', 0.4211), ('pt_34', 0.4504), ('pt_32', 0.4659)]
+run 1 [12 tokens]: 'Para apresentar uma queixa contra um vendedor.'
+run 2 [21 tokens]: 'Para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?'
+run 3 [21 tokens]: 'Para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?'
+run 4 [44 tokens]: 'Para apresentar uma queixa contra um vendedor, você precisa ligar para o número de telefone da associação de consumidores nacional ou ao serviço de assistência que mencionou no contrato do vendedor.'
+run 5 [37 tokens]: 'Para apresentar uma queixa contra um vendedor, você deve ligar para o número de telefone da associação de consumidores nacional ou dos serviços de assistência recomendados.'
+
+DONE
+
+[exited with code 0]

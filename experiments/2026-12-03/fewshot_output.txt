@@ -1,0 +1,110 @@
+within how many days must the trader deliver? -> [('en_28', 0.2262), ('en_26', 0.249), ('en_29', 0.2648)]
+em quantos dias deve o vendedor efetuar a entrega? -> [('pt_30', 0.2589), ('pt_28', 0.2677), ('pt_29', 0.3468)]
+how many years does the legal guarantee last? -> [('en_14', 0.3991), ('en_12', 0.4002), ('en_31', 0.4065)]
+quantos anos dura a garantia legal? -> [('pt_13', 0.3285), ('pt_33', 0.355), ('pt_5', 0.361)]
+what is the capital of Portugal? -> [('en_35', 0.6993), ('en_34', 0.7053), ('en_2', 0.708)]
+qual é a capital de Portugal? -> [('pt_37', 0.6571), ('pt_36', 0.6608), ('pt_3', 0.6889)]
+how much money must the trader pay me as a fine if delivery is late? -> [('en_29', 0.3045), ('en_27', 0.3057), ('en_28', 0.3319)]
+quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar? -> [('pt_28', 0.376), ('pt_32', 0.3839), ('pt_29', 0.3924)]
+
+===== ONE FULL PROMPT, as sent (fair EN) =====
+Answer the question using only the context.
+Answer in the same language as the question.
+If the context does not contain the answer, say "error 404: not found".
+
+Example 1
+Context: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.
+Question: What is an ideal range for the angle the knees should form when striding?
+Answer: 60 to 90 degrees
+
+Example 2
+Context: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.
+Question: what is the name of the person with the best running form in the world?
+Answer: error 404: not found
+
+Now answer this one
+Context:
+Still need help?
+If you don't collect your purchase straight away or have ordered it for delivery at home the trader should deliver it to you within 30 days – unless you specifically agreed on a different delivery time.
+If you don't receive the goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+These solutions are your minimum right, however national rules in your country may give you extra protection.
+Read more about guarantees and returns in your country
+Still need help?
+If you don't get your purchase from the shop straight away or have ordered something in a shop for delivery at home, the trader should deliver it to you within 30 days – unless you specifically agreed on a different delivery time.
+If you don't receive your goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+If you don't receive the goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+If the trader still doesn't deliver within the extended deadline then you're entitled to terminate your contract and be reimbursed as soon as possible. You don't have to give the trader extra time if they refuse to deliver or when an agreed delivery time is essential, for example, if you need the goods for a specific event, such as a dress for a wedding.
+Read more about shipping and delivery
+Still need help?
+Question: within how many days must the trader deliver?
+Answer:
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [550 prompt tok, 7 tok, 20.0s]: 'Error 404: not found'
+run 2 [550 prompt tok, 2 tok, 0.4s]: '30'
+run 3 [550 prompt tok, 7 tok, 0.9s]: 'Error 404: not found'
+run 4 [550 prompt tok, 7 tok, 0.9s]: 'Error 404: not found'
+run 5 [550 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [715 prompt tok, 7 tok, 6.8s]: 'Error 404: not found'
+run 2 [715 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 3 [715 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 4 [715 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 5 [715 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [guarantee] EN: how many years does the legal guarantee last?
+run 1 [539 prompt tok, 3 tok, 4.1s]: '2 years'
+run 2 [539 prompt tok, 7 tok, 0.9s]: 'Error 404: not found'
+run 3 [539 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 4 [539 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 5 [539 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [guarantee] PT: quantos anos dura a garantia legal?
+run 1 [693 prompt tok, 7 tok, 6.5s]: 'Error 404: not found'
+run 2 [693 prompt tok, 7 tok, 0.9s]: 'Error 404: not found'
+run 3 [693 prompt tok, 8 tok, 0.8s]: 'Error 404: não encontrado.'
+run 4 [693 prompt tok, 7 tok, 0.9s]: 'Error 404: not found'
+run 5 [693 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [500 prompt tok, 7 tok, 4.0s]: 'Error 404: not found'
+run 2 [500 prompt tok, 8 tok, 0.9s]: 'Error 404: not found.'
+run 3 [500 prompt tok, 7 tok, 0.7s]: 'Error 404: not found'
+run 4 [500 prompt tok, 7 tok, 0.7s]: 'Error 404: not found'
+run 5 [500 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [627 prompt tok, 7 tok, 5.6s]: 'Error 404: not found'
+run 2 [627 prompt tok, 8 tok, 0.8s]: 'Error 404: not found.'
+run 3 [627 prompt tok, 4 tok, 0.5s]: 'Context: Lisbon'
+run 4 [627 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 5 [627 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [562 prompt tok, 7 tok, 4.8s]: 'Error 404: not found'
+run 2 [562 prompt tok, 7 tok, 0.8s]: 'error 404: not found'
+run 3 [562 prompt tok, 7 tok, 0.7s]: 'error 404: not found'
+run 4 [562 prompt tok, 7 tok, 0.7s]: 'error 404: not found'
+run 5 [562 prompt tok, 7 tok, 0.9s]: 'error 404: not found'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [708 prompt tok, 8 tok, 6.7s]: 'Error 404: not found.'
+run 2 [708 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 3 [708 prompt tok, 8 tok, 1.0s]: 'Error 404: not found.'
+run 4 [708 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+run 5 [708 prompt tok, 7 tok, 0.8s]: 'Error 404: not found'
+
+===== AUTO COUNTS (raw flags only, answers still need reading by hand), 85s total =====
+  fair      en: 30 1/5 | 2 years 0/5 | Lisbon 0/5 | 404 4/5 | copies example 0/5
+  fair      pt: 30 0/5 | 2 years 0/5 | Lisbon 0/5 | 404 5/5 | copies example 0/5
+  guarantee en: 30 0/5 | 2 years 1/5 | Lisbon 0/5 | 404 4/5 | copies example 0/5
+  guarantee pt: 30 0/5 | 2 years 0/5 | Lisbon 0/5 | 404 5/5 | copies example 0/5
+  capital   en: 30 0/5 | 2 years 0/5 | Lisbon 0/5 | 404 5/5 | copies example 0/5
+  capital   pt: 30 0/5 | 2 years 0/5 | Lisbon 1/5 | 404 4/5 | copies example 0/5
+  fine      en: 30 0/5 | 2 years 0/5 | Lisbon 0/5 | 404 5/5 | copies example 0/5
+  fine      pt: 30 0/5 | 2 years 0/5 | Lisbon 0/5 | 404 5/5 | copies example 0/5
+
+DONE

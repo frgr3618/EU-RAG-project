@@ -1,0 +1,49 @@
+RECREATED 2026-11-02: copied from the printed output of compare.py as shown in the
+conversation. compare_results.json went missing from the scratchpad (cause unknown),
+so this text replaces it.
+
+##### EN: within how many days must the trader deliver?
+ids: [('en_28', 0.2262), ('en_26', 0.249), ('en_29', 0.2648)]
+chunk 1 contains '30 days': True
+chunk 2 contains '30 days': True
+chunk 3 contains '30 days': True
+
+--- EN | fallback line KEPT ---
+run 1 [mentions 30: False] [6 tokens]: "I don't know."
+run 2 [mentions 30: False] [6 tokens]: "I don't know."
+run 3 [mentions 30: False] [6 tokens]: "I don't know."
+run 4 [mentions 30: False] [6 tokens]: "I don't know."
+run 5 [mentions 30: False] [6 tokens]: "I don't know."
+
+--- EN | fallback line DELETED ---
+run 1 [mentions 30: True] [11 tokens]: 'You must deliver your purchase within 30 days.'
+run 2 [mentions 30: True] [4 tokens]: '30 days.'
+run 3 [mentions 30: True] [6 tokens]: 'within 30 days.'
+run 4 [mentions 30: True] [5 tokens]: 'within 30 days'
+run 5 [mentions 30: True] [12 tokens]: 'The trader must deliver your purchase within 30 days.'
+
+##### PT: em quantos dias deve o vendedor efetuar a entrega?
+ids: [('pt_30', 0.2589), ('pt_28', 0.2677), ('pt_29', 0.3468)]
+chunk 1 contains '30 dias': True
+chunk 2 contains '30 dias': True
+chunk 3 contains '30 dias': True
+
+--- PT | fallback line KEPT ---
+run 1 [mentions 30: False] [7 tokens]: 'Donde, não sei.'
+run 2 [mentions 30: False] [4 tokens]: 'Não sei.'
+run 3 [mentions 30: False] [5 tokens]: "Don't know."
+run 4 [mentions 30: False] [9 tokens]: 'Donde estou? Não sei.'
+run 5 [mentions 30: False] [9 tokens]: 'Donde estiver o vendedor?'
+
+--- PT | fallback line DELETED ---
+run 1 [mentions 30: True] [18 tokens]: 'O vendedor dispõe de 30 dias para efetuar a entrega.'
+run 2 [mentions 30: True] [55 tokens]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 3 [mentions 30: True] [31 tokens]: 'O vendedor deve efetuar a entrega do artigo no prazo de 30 dias, salvo acordo explícito da sua parte.'
+run 4 [mentions 30: True] [37 tokens]: 'O vendedor dispõe de 30 dias para efetuar a entrega do artigo, salvo acordo explícito da sua parte quanto a um prazo diferente.'
+run 5 [mentions 30: True] [70 tokens]: 'De acordo com o texto, o vendedor deve efetuar a entrega nos seguintes prazos:\n\n* 30 dias se a compra ou solicitação de entrega ao domicílio for feita no momento da compra.\n* Um prazo suplementar razoável se não for possível cumprir o primeiro prazo.'
+
+===== COUNT: runs mentioning 30, out of 5 =====
+EN | fallback KEPT: 0/5
+EN | fallback DELETED: 5/5
+PT | fallback KEPT: 0/5
+PT | fallback DELETED: 5/5

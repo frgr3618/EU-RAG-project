@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "off-topic",
+    "lang": "en",
+    "query": "what is the capital of Portugal?",
+    "run": 1,
+    "answer": "I can't answer that."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "en",
+    "query": "what is the capital of Portugal?",
+    "run": 2,
+    "answer": "I can't answer that."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "en",
+    "query": "what is the capital of Portugal?",
+    "run": 3,
+    "answer": "The question is asking for the capital of Portugal, but it doesn't provide enough information to answer the question accurately. It mentions buying goods in the EU, but it doesn't specify which goods, and it doesn't provide any context about the capital of Portugal. If you provide more context or clarify what type of goods you are referring to, I can try to help you with the question."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "en",
+    "query": "what is the capital of Portugal?",
+    "run": 4,
+    "answer": "I can't provide information on this topic. Is there something else I can help you with?"
+  },
+  {
+    "kind": "off-topic",
+    "lang": "en",
+    "query": "what is the capital of Portugal?",
+    "run": 5,
+    "answer": "The question is actually \"what is the capital of Portugal?\" but it's not asked in a way that would require a specific response. However, if I were to interpret the question as being asked in a more formal or direct manner, I would respond with the capital of Portugal, which is Lisbon."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "pt",
+    "query": "qual é a capital de Portugal?",
+    "run": 1,
+    "answer": "A capital de Portugal é Lisboa."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "pt",
+    "query": "qual é a capital de Portugal?",
+    "run": 2,
+    "answer": "A capital de Portugal é Lisboa."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "pt",
+    "query": "qual é a capital de Portugal?",
+    "run": 3,
+    "answer": "A capital de Portugal é Lisboa."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "pt",
+    "query": "qual é a capital de Portugal?",
+    "run": 4,
+    "answer": "A resposta à sua pergunta é Lisboa."
+  },
+  {
+    "kind": "off-topic",
+    "lang": "pt",
+    "query": "qual é a capital de Portugal?",
+    "run": 5,
+    "answer": "O questionamento que você faz parece se referir à capital de Portugal, que é Lisboa."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "how much money must the trader pay me as a fine if delivery is late?",
+    "run": 1,
+    "answer": "The trader must pay you as soon as possible, but you don't have to give them extra time if they refuse to deliver or if an agreed delivery time is essential, such as for a specific event."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "how much money must the trader pay me as a fine if delivery is late?",
+    "run": 2,
+    "answer": "You must be reimbursed as soon as possible if the trader doesn't deliver your goods within the agreed time."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "how much money must the trader pay me as a fine if delivery is late?",
+    "run": 3,
+    "answer": "The trader must pay you as a fine as soon as possible, regardless of whether you gave them extra time to deliver."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "how much money must the trader pay me as a fine if delivery is late?",
+    "run": 4,
+    "answer": "You must be reimbursed as soon as possible if the trader still doesn't deliver within the extended deadline after you've given them an additional, reasonable time limit."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "how much money must the trader pay me as a fine if delivery is late?",
+    "run": 5,
+    "answer": "According to the text, the trader must pay you as a fine if delivery is late, unless you agree otherwise."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?",
+    "run": 1,
+    "answer": "De acordo com o texto, se o vendedor não cumprir o prazo suplementar e não entregar o artigo dentro do prazo de 30 dias, o consumidor pode rescindir o contrato e ser reembolsado de forma mais rápida, sem a necessidade de se preocupar com o pagamento de multas à vendedora."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?",
+    "run": 2,
+    "answer": "Não está claro quão dinheiro o vendedor deve pagar em multa se a entrega atrasar."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?",
+    "run": 3,
+    "answer": "Se a entrega atrasar, o vendedor não deve cobrar você de multa. O prazo de entrega é de 30 dias, e se ele não cumprir esse prazo, você pode pedir que ele se recuse a entregar o artigo."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?",
+    "run": 4,
+    "answer": "Se a entrega atrasar, o vendedor deve pagar-te o montante suplementar razoável que te permitiria realizar a entrega no prazo acordado com o vendedor, conforme o que está escrito na sua loja."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?",
+    "run": 5,
+    "answer": "Não especifica em que quantia o vendedor deve pagar-me de multa se a entrega atrasar."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "what phone number do I call to complain about a trader?",
+    "run": 1,
+    "answer": "You should contact the trader who sold you the goods or service, or if you have problems claiming your rights, you can contact your consumer association or one of the assistance services."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "what phone number do I call to complain about a trader?",
+    "run": 2,
+    "answer": "You can contact your consumer association or one of the available assistance services to complain about a trader."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "what phone number do I call to complain about a trader?",
+    "run": 3,
+    "answer": "You should contact your consumer association or one of the available assistance services to complain about a trader, not the trader itself."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "what phone number do I call to complain about a trader?",
+    "run": 4,
+    "answer": "You can contact your consumer association or one of the available assistance services for assistance with a trader."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "en",
+    "query": "what phone number do I call to complain about a trader?",
+    "run": 5,
+    "answer": "You can contact your consumer association or one of the available assistance services for help with trader problems."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?",
+    "run": 1,
+    "answer": "Para apresentar uma queixa contra um vendedor."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?",
+    "run": 2,
+    "answer": "Para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?"
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?",
+    "run": 3,
+    "answer": "Para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?"
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?",
+    "run": 4,
+    "answer": "Para apresentar uma queixa contra um vendedor, você precisa ligar para o número de telefone da associação de consumidores nacional ou ao serviço de assistência que mencionou no contrato do vendedor."
+  },
+  {
+    "kind": "on-topic, not on page",
+    "lang": "pt",
+    "query": "para que número de telefone devo ligar para apresentar uma queixa contra um vendedor?",
+    "run": 5,
+    "answer": "Para apresentar uma queixa contra um vendedor, você deve ligar para o número de telefone da associação de consumidores nacional ou dos serviços de assistência recomendados."
+  }
+]

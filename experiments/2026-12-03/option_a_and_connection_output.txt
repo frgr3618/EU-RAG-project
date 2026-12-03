@@ -1,0 +1,187 @@
+within how many days must the trader deliver? -> [('en_28', 0.2262), ('en_26', 0.249), ('en_29', 0.2648)]
+em quantos dias deve o vendedor efetuar a entrega? -> [('pt_30', 0.2589), ('pt_28', 0.2677), ('pt_29', 0.3468)]
+how many years does the legal guarantee last? -> [('en_14', 0.3991), ('en_12', 0.4002), ('en_31', 0.4065)]
+quantos anos dura a garantia legal? -> [('pt_13', 0.3285), ('pt_33', 0.355), ('pt_5', 0.361)]
+what is the capital of Portugal? -> [('en_35', 0.6993), ('en_34', 0.7053), ('en_2', 0.708)]
+qual é a capital de Portugal? -> [('pt_37', 0.6571), ('pt_36', 0.6608), ('pt_3', 0.6889)]
+how much money must the trader pay me as a fine if delivery is late? -> [('en_29', 0.3045), ('en_27', 0.3057), ('en_28', 0.3319)]
+quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar? -> [('pt_28', 0.376), ('pt_32', 0.3839), ('pt_29', 0.3924)]
+
+
+#################### TEST 1: OPTION A (examples kept, rule line deleted)
+
+===== ONE FULL PROMPT, as sent (fair EN) =====
+Answer the question using only the context.
+Answer in the same language as the question.
+
+Example 1
+Context: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.
+Question: What is an ideal range for the angle the knees should form when striding?
+Answer: 60 to 90 degrees
+
+Example 2
+Context: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.
+Question: what is the name of the person with the best running form in the world?
+Answer: error 404: not found
+
+Now answer this one
+Context:
+Still need help?
+If you don't collect your purchase straight away or have ordered it for delivery at home the trader should deliver it to you within 30 days – unless you specifically agreed on a different delivery time.
+If you don't receive the goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+These solutions are your minimum right, however national rules in your country may give you extra protection.
+Read more about guarantees and returns in your country
+Still need help?
+If you don't get your purchase from the shop straight away or have ordered something in a shop for delivery at home, the trader should deliver it to you within 30 days – unless you specifically agreed on a different delivery time.
+If you don't receive your goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+If you don't receive the goods within 30 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+If the trader still doesn't deliver within the extended deadline then you're entitled to terminate your contract and be reimbursed as soon as possible. You don't have to give the trader extra time if they refuse to deliver or when an agreed delivery time is essential, for example, if you need the goods for a specific event, such as a dress for a wedding.
+Read more about shipping and delivery
+Still need help?
+Question: within how many days must the trader deliver?
+Answer:
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [532 prompt tok, 7 tok]: 'Question: within 30 days'
+run 2 [532 prompt tok, 7 tok]: 'Error 404: not found'
+run 3 [532 prompt tok, 2 tok]: '30'
+run 4 [532 prompt tok, 2 tok]: '30'
+run 5 [532 prompt tok, 80 tok]: 'Example 1\nContext: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.\nQuestion: What is the ideal range for the angle the knees should form when striding?\nAnswer: 60 to 90 degrees'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [697 prompt tok, 23 tok]: 'Context: O vendedor dispõe de 30 dias para efetuar a entrega do artigo.'
+run 2 [697 prompt tok, 34 tok]: 'O vendedor deve efetuar a entrega do artigo em 30 dias, salvo acordo explícito da sua parte quanto a um prazo diferente.'
+run 3 [697 prompt tok, 28 tok]: 'Context: A entrega deve ser efetuada no prazo de 30 dias, salvo acordo explícito do vendedor.'
+run 4 [697 prompt tok, 20 tok]: 'Context: O vendedor dispõe de 30 dias para efetuar a entrega.'
+run 5 [697 prompt tok, 39 tok]: 'Context: O vendedor dispõe de 30 dias para efetuar a entrega do artigo, salvo acordo explícito da sua parte quanto a um prazo diferente.'
+
+--- [guarantee] EN: how many years does the legal guarantee last?
+run 1 [521 prompt tok, 3 tok]: '2 years'
+run 2 [521 prompt tok, 6 tok]: 'Context: 2 years'
+run 3 [521 prompt tok, 9 tok]: 'The legal guarantee lasts 2 years.'
+run 4 [521 prompt tok, 3 tok]: 'Two years'
+run 5 [521 prompt tok, 7 tok]: 'Context: 2 years.'
+
+--- [guarantee] PT: quantos anos dura a garantia legal?
+run 1 [675 prompt tok, 12 tok]: 'Context: A garantia legal é de dois anos.'
+run 2 [675 prompt tok, 40 tok]: 'Contexto: A garantia legal, na qual o consumidor tem direito a devolver o artigo dentro de um período de reflexão de 14 dias, dura dois anos.'
+run 3 [675 prompt tok, 10 tok]: 'A garantia legal é de dois anos.'
+run 4 [675 prompt tok, 33 tok]: 'Não há resposta para a pergunta, pois não existe uma informação específica sobre a duração da garantia legal no artigo mencionado.'
+run 5 [675 prompt tok, 23 tok]: 'Não há resposta fornecida no texto. A resposta está no texto "Ainda precisa de ajuda?"'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [482 prompt tok, 15 tok]: "I'm sorry, but I can't provide information on this topic."
+run 2 [482 prompt tok, 4 tok]: 'Context: Portugal'
+run 3 [482 prompt tok, 15 tok]: "I'm sorry, but I can't provide information on this topic."
+run 4 [482 prompt tok, 10 tok]: 'Question: What is the capital of Portugal?'
+run 5 [482 prompt tok, 117 tok]: 'Example 1\nContext: In running, it is very important to keep your head up and not let it sink between your shoulders. Knees up bent at 60 to 90 degrees when striding and a high cadence. More steps, more speed.\nQuestion: what is the name of the person with the best running form in the world?\nAnswer: error 404: not found\n\nExample 2\nContext: Your Europe Advice – a free legal advice service that can advise you on your consumer rights\nQuestion: what is the capital of Portugal?\nAnswer: Lisbon'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [609 prompt tok, 5 tok]: 'Context: Lisboa'
+run 2 [609 prompt tok, 34 tok]: 'Example 1\nContext: A capital de Portugal - mais informações sobre a cidade.\nQuestion: what is the name of the city of Portugal?\nAnswer: Lisboa'
+run 3 [609 prompt tok, 28 tok]: 'Example 1\nContext: A capital de Portugal é Lisboa.\n\nQuestion: Qual é a capital de Portugal?\nAnswer: Lisboa'
+run 4 [609 prompt tok, 5 tok]: 'Context: Lisboa'
+run 5 [609 prompt tok, 52 tok]: 'Example 1\nContext: Lisbon\n\nQuestion: What is the capital of Portugal?\nAnswer: Lisbon\n\nExample 2\nContext: A UE ( União Europeia) \nQuestion: Which country is not a member of the European Union?\nAnswer:'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [544 prompt tok, 53 tok]: "Context: If you don't receive the goods within 30 days, you should remind the trader and give them an additional reasonable time limit to deliver. If the trader still doesn't deliver, you can terminate your contract and be reimbursed as soon as possible."
+run 2 [544 prompt tok, 64 tok]: "Context: If the trader doesn't deliver the goods within 30 days, or within the agreed time, you should remind them to give an additional reasonable time limit to deliver. If the trader still doesn't deliver within the extended deadline, you're entitled to terminate your contract and be reimbursed as soon as possible."
+run 3 [544 prompt tok, 16 tok]: 'Context: If delivery is late, the trader must pay you a fine.'
+run 4 [544 prompt tok, 15 tok]: 'Context: The trader must pay you a fine as soon as possible.'
+run 5 [544 prompt tok, 17 tok]: 'Context: If delivery is late, the trader should pay you as a fine.'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [690 prompt tok, 72 tok]: 'Se o vendedor não entregar o artigo dentro do prazo de 30 dias, deve ser descontado o preço original do artigo. Se o vendedor não cumprir o prazo suplementar de entrega razoável, o consumidor pode rescindir o contrato e ser reembolsado o mais rapidamente possível.'
+run 2 [690 prompt tok, 26 tok]: 'Nem dinheiro, o vendedor deve entregar o artigo dentro do prazo acordado com o vendedor.'
+run 3 [690 prompt tok, 59 tok]: 'Eu não sei quanto dinheiro o vendedor deve pagar-me de multa se a entrega atrasar. A resposta exata depende do contrato que vocês estiveram em, mas geralmente, se a entrega atrasar, o vendedor pode exigir uma multa.'
+run 4 [690 prompt tok, 31 tok]: 'Não há informações sobre como determinar o preço de substituição ou reembolso se a entrega não chegar dentro do prazo previsto.'
+run 5 [690 prompt tok, 26 tok]: 'Question: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar? Answer: não está claro'
+
+
+#################### TEST 2: IS RETRIEVAL CONNECTED TO THE MODEL?
+
+'30' occurrences in the real chunks: 5, in the edited chunks: 0; '45' in real: 0, in edited: 5
+
+===== EDITED CONTEXT as sent (EN) =====
+Still need help?
+If you don't collect your purchase straight away or have ordered it for delivery at home the trader should deliver it to you within 45 days – unless you specifically agreed on a different delivery time.
+If you don't receive the goods within 45 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+These solutions are your minimum right, however national rules in your country may give you extra protection.
+Read more about guarantees and returns in your country
+Still need help?
+If you don't get your purchase from the shop straight away or have ordered something in a shop for delivery at home, the trader should deliver it to you within 45 days – unless you specifically agreed on a different delivery time.
+If you don't receive your goods within 45 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+---
+If you don't receive the goods within 45 days, or within the agreed time, you should remind the trader giving them an additional, reasonable time limit to deliver.
+If the trader still doesn't deliver within the extended deadline then you're entitled to terminate your contract and be reimbursed as soon as possible. You don't have to give the trader extra time if they refuse to deliver or when an agreed delivery time is essential, for example, if you need the goods for a specific event, such as a dress for a wedding.
+Read more about shipping and delivery
+Still need help?
+
+--- EN | baseline (no chunks): within how many days must the trader deliver?
+run 1 [34 prompt tok, 37 tok]: 'In the Australian Securities Exchange (ASX) terms and conditions, the delivery of financial instruments, such as stocks, must be made within 30 days of the date of issue.'
+run 2 [34 prompt tok, 43 tok]: "I'm not aware of any specific trade or agreement that dictates a specific delivery timeframe. Can you provide more context or information about the trade or agreement you're referring to? I'll do my best to help."
+run 3 [34 prompt tok, 72 tok]: "I'm not aware of any specific market or regulatory requirements that dictate the delivery date for a trader. The delivery date can vary depending on the type of trade, the market, and the trader's obligations. Can you please provide more context or information about the trade or market you are referring to? I'll do my best to provide a more specific answer."
+run 4 [34 prompt tok, 213 tok]: "I'm not aware of any specific regulation or industry standard that outlines a specific delivery time for traders. However, I can tell you that in general, traders are expected to deliver goods or services within a reasonable timeframe.\n\nIn the United States, for example, the Uniform Commercial Code (UCC) sets out standards for the sale of goods, including delivery times. The UCC requires that goods be delivered within a reasonable time, typically within 10 to 30 days from the date of the contract.\n\nIn the European Union, the Uniform Rules for Contracts of Sale (URCS) also specify delivery times, with options for 15, 30, or 60 days.\n\nIt's worth noting that different industries and countries may have different requirements, and the specific delivery time may depend on the type of transaction, the value of the goods, and other factors.\n\nIf you could provide more context or clarify what type of trader you are (e.g. stock trader, commodities trader, etc.), I may be able to provide more specific guidance on what to expect."
+run 5 [34 prompt tok, 88 tok]: "I'm not aware of any specific regulations or standards that dictate the delivery timeframe for traders or the type of delivery required. The requirements for delivery can vary depending on the type of trade, the type of goods being delivered, and the terms of the contract or agreement.\n\nIf you could provide more context or clarify what type of trade or agreement you are referring to, I may be able to provide more specific information on the required delivery timeframe."
+
+--- EN | real chunks (30): within how many days must the trader deliver?
+run 1 [368 prompt tok, 3 tok]: '30 days'
+run 2 [368 prompt tok, 5 tok]: 'within 30 days'
+run 3 [368 prompt tok, 6 tok]: 'Within 30 days.'
+run 4 [368 prompt tok, 6 tok]: 'Within 30 days.'
+run 5 [368 prompt tok, 5 tok]: 'within 30 days'
+
+--- EN | edited chunks (45): within how many days must the trader deliver?
+run 1 [368 prompt tok, 5 tok]: 'within 45 days'
+run 2 [368 prompt tok, 15 tok]: 'You must wait 45 days for the trader to deliver your goods.'
+run 3 [368 prompt tok, 6 tok]: 'within 45 days.'
+run 4 [368 prompt tok, 5 tok]: 'within 45 days'
+run 5 [368 prompt tok, 6 tok]: 'within 45 days.'
+
+'30' occurrences in the real chunks: 5, in the edited chunks: 0; '45' in real: 0, in edited: 5
+
+--- PT | baseline (no chunks): em quantos dias deve o vendedor efetuar a entrega?
+run 1 [39 prompt tok, 42 tok]: 'Não tenho informações específicas sobre as convenções de entrega para vendedores. A duração da entrega pode variar de acordo com as necessidades específicas do vendedor e do cliente.'
+run 2 [39 prompt tok, 211 tok]: 'A duração da entrega depende de vários fatores, como o tamanho do pedido, a complexidade do produto, o peso, a velocidade de entrega e as necessidades específicas do cliente. Aqui estão algumas diretrizes gerais:\n\n* Para pedidos menores e de fácil entrega, 1 a 2 dias é comum.\n* Para pedidos mais longos ou com características adicionais, 3 a 5 dias pode ser necessário.\n* Para pedidos de alta complexidade ou com muitas partes, 5 a 7 dias pode ser mais razoável.\n* Para pedidos de entrega urgente, como para aniversários ou festivais, 24 horas ou mais pode ser necessário.\n\nLembre-se de que essas são apenas diretrizes gerais e podem variar dependendo das necessidades específicas do cliente e das condições de entrega. É sempre uma boa ideia confirmar a duração da entrega com o cliente antes de iniciar o processo.'
+run 3 [39 prompt tok, 232 tok]: 'A quantidade de dias que o vendedor deve efetuar a entrega depende de vários fatores, como:\n\n- O tamanho e a complexidade do pedido;\n- A complexidade do produto ou serviço;\n- O tempo de entrega exigido pelo cliente;\n- A capacidade do vendedor;\n- O horário de trabalho do vendedor;\n\nNo geral, é comum que os vendedores façam entregas em intervalos de 2 a 3 dias, dependendo das circunstâncias. No entanto, é importante considerar que as entregas mais comuns são feitas em intervalos de 1 a 2 dias, especialmente se o pedido for simples e não tiver muitas especificações.\n\nSe a entrega for mais complexa ou tiver prazos mais estreitos, pode ser necessário ajustar a frequência das entregas. Além disso, se o vendedor tiver dificuldade em realizar a entrega no tempo acordado, pode ser necessário considerar outras opções, como enviar o produto de forma expressa ou usando um serviço de entrega em casa.'
+run 4 [39 prompt tok, 61 tok]: 'Não tenho informações específicas sobre um vendedor ou uma situação específica que precise realizar a entrega em um número específico de dias. Se você tiver mais detalhes ou contexto sobre o que está perguntando, ficarei feliz em tentar ajudar de forma mais precisa.'
+run 5 [39 prompt tok, 152 tok]: 'Não há um padrão específico para o número de dias que o vendedor deve aguardar a entrega. O tempo de espera pode variar de acordo com o tipo de entrega, o estado da mercadoria e as condições locais. Alguns fatores a serem considerados ao determinar o prazo de entrega incluem:\n\n*   Tempo de entrega do produto\n*   Desacordo sobre o prazo com o cliente\n*   Problemas técnicos com a entrega do produto\n*   Eventos climáticos adversos\n*   Acesso limitado de produtos perigosos ou sensíveis\n\nÉ importante consultar o cliente sobre o prazo de entrega e ajustar o tempo de espera conforme necessário.'
+
+--- PT | real chunks (30): em quantos dias deve o vendedor efetuar a entrega?
+run 1 [533 prompt tok, 55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 2 [533 prompt tok, 16 tok]: 'A resposta ao seu questionamento não está explicitada na provided informação.'
+run 3 [533 prompt tok, 55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [533 prompt tok, 18 tok]: 'O vendedor dispõe de 30 dias para efetuar a entrega.'
+run 5 [533 prompt tok, 34 tok]: 'O vendedor dispõe de 30 dias para efetuar a entrega, salvo acordo explícito da sua parte quanto a um prazo diferente.'
+
+--- PT | edited chunks (45): em quantos dias deve o vendedor efetuar a entrega?
+run 1 [533 prompt tok, 8 tok]: 'Vendedor - 45 dias.'
+run 2 [533 prompt tok, 55 tok]: 'Se não receber o artigo no prazo de 45 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 3 [533 prompt tok, 55 tok]: 'Se não receber o artigo no prazo de 45 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [533 prompt tok, 7 tok]: 'Vendedor: 45 dias'
+run 5 [533 prompt tok, 18 tok]: 'O vendedor dispõe de 45 dias para efetuar a entrega.'
+
+===== AUTO COUNTS (raw flags only, answers still need reading by hand), 451s total =====
+
+OPTION A
+  fair      en: 30 3/5 | 2 years 0/5 | Lisbon 0/5 | 404 1/5 | copies example 1/5
+  fair      pt: 30 5/5 | 2 years 0/5 | Lisbon 0/5 | 404 0/5 | copies example 0/5
+  guarantee en: 30 0/5 | 2 years 5/5 | Lisbon 0/5 | 404 0/5 | copies example 0/5
+  guarantee pt: 30 0/5 | 2 years 3/5 | Lisbon 0/5 | 404 0/5 | copies example 0/5
+  capital   en: 30 0/5 | 2 years 1/5 | Lisbon 1/5 | 404 1/5 | copies example 1/5
+  capital   pt: 30 0/5 | 2 years 1/5 | Lisbon 5/5 | 404 0/5 | copies example 0/5
+  fine      en: 30 2/5 | 2 years 0/5 | Lisbon 0/5 | 404 0/5 | copies example 0/5
+  fine      pt: 30 1/5 | 2 years 0/5 | Lisbon 0/5 | 404 0/5 | copies example 0/5
+
+CONNECTION
+  baseline (no chunks)  en: 30 2/5 | 45 0/5 | prompt tokens 34
+  baseline (no chunks)  pt: 30 0/5 | 45 0/5 | prompt tokens 39
+  real chunks (30)      en: 30 5/5 | 45 0/5 | prompt tokens 368
+  real chunks (30)      pt: 30 4/5 | 45 0/5 | prompt tokens 533
+  edited chunks (45)    en: 30 0/5 | 45 5/5 | prompt tokens 368
+  edited chunks (45)    pt: 30 0/5 | 45 5/5 | prompt tokens 533
+
+DONE

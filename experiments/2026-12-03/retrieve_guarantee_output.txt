@@ -1,0 +1,39 @@
+================================================================================
+how many years does the legal guarantee last?
+
+--- en_14  distance 0.3991
+Shops or producers will sometimes offer you an additional commercial guarantee (also called a "warranty"), either included in the price of the product or at an extra cost. This can give you better protection but can never replace or reduce the 2-year minimum guarantee, which you always have under EU rules.
+Similarly, if a shop sells you a new product more cheaply and claims that you have no guarantee, this only means that you don't have any additional protection. You always have the right to a 2-year guarantee free of charge if the product turns out to be faulty or not as advertised.
+
+--- en_12  distance 0.4002
+Under EU consumer rules you always have the right to a 2-year minimum guarantee at no cost, regardless of whether you bought your goods in a shop, online or through distance selling, such as from a catalogue or by telephone. This 2-year guarantee is your minimum right, however national rules in your country may give you extra protection.
+Read more about guarantees and returns in your country
+Warning
+You might not be entitled to a refund if the problem is minor, such as a scratch on a CD case.
+
+--- en_31  distance 0.4065
+Remember that you always have a 2-year minimum guarantee at no cost. This 2-year guarantee is your minimum right, however national rules in your country may give you extra protection.
+Find out more about guarantees and returns in your country
+Still need help?
+The trader is responsible for any damage to your goods from the time they are dispatched until you receive them.
+================================================================================
+quantos anos dura a garantia legal?
+
+--- pt_13  distance 0.3285
+Ao abrigo da legislação europeia em matéria de proteção dos consumidores, tem sempre direito gratuitamente a uma garantia de, pelo menos, dois anos, independentemente de ter comprado o artigo numa loja, pela Internet ou à distância (por correspondência, telefone, etc.). Esta garantia de dois anos é um direito mínimo. A legislação do seu país pode, contudo, oferecer uma proteção suplementar.
+Saiba mais sobre garantias e devoluções no seu país
+Aviso
+Poderá não ter direito ao reembolso quando se trate de um problema insignificante, por exemplo um risco na caixa de um CD.
+
+--- pt_33  distance 0.3550
+Por conseguinte, se ao receber um artigo encomendado numa loja, constatar que este tem um defeito ou não funciona como deveria, tem direito a exigir a sua reparação ou substituição ou, se tal não for possível, obter um desconto do preço original ou o reembolso do montante pago.
+Lembre-se que tem sempre direito gratuitamente a uma garantia de, pelo menos, dois anos. Esta garantia de dois anos é um direito mínimo. A legislação do seu país pode, contudo, oferecer uma proteção suplementar.
+Saiba mais sobre garantias e devoluções no seu país
+Ainda precisa de ajuda?
+
+--- pt_5  distance 0.3610
+A um particular
+Os artigos em segunda mão comprados a um comerciante também são abrangidos pela legislação europeia de proteção dos consumidores, nomeadamente no que diz respeito à garantia legal mínima de dois anos e ao prazo de reflexão com a duração de 14 dias. Em alguns países da UE, o comprador e o vendedor podem chegar a acordo sobre um período de garantia inferior a dois anos, mas que não pode em caso algum ser inferior a um ano. Isto deve ficar absolutamente claro no momento da compra.
+Onde comprou o artigo?
+Numa loja
+Pela Internet, por telefone ou por correspondência

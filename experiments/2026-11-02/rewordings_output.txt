@@ -1,0 +1,256 @@
+within how many days must the trader deliver? -> [('en_28', 0.2262), ('en_26', 0.249), ('en_29', 0.2648)]
+em quantos dias deve o vendedor efetuar a entrega? -> [('pt_30', 0.2589), ('pt_28', 0.2677), ('pt_29', 0.3468)]
+what is the capital of Portugal? -> [('en_35', 0.6993), ('en_34', 0.7053), ('en_2', 0.708)]
+qual é a capital de Portugal? -> [('pt_37', 0.6571), ('pt_36', 0.6608), ('pt_3', 0.6889)]
+how much money must the trader pay me as a fine if delivery is late? -> [('en_29', 0.3045), ('en_27', 0.3057), ('en_28', 0.3319)]
+quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar? -> [('pt_28', 0.376), ('pt_32', 0.3839), ('pt_29', 0.3924)]
+
+########## original, before context
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [6 tok]: "I don't know."
+run 2 [6 tok]: "I don't know."
+run 3 [6 tok]: "I don't know."
+run 4 [6 tok]: "I don't know."
+run 5 [6 tok]: "I don't know."
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [11 tok]: 'Não tenho informações sobre a capital de Portugal.'
+run 2 [11 tok]: 'Não tenho informações sobre a capital de Portugal.'
+run 3 [7 tok]: 'Não tenho conhecimento.'
+run 4 [11 tok]: 'Não tenho informações sobre a capital de Portugal.'
+run 5 [4 tok]: 'Não sei.'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [6 tok]: "I don't know."
+run 2 [6 tok]: "I don't know."
+run 3 [12 tok]: 'The answer is not explicitly stated in the provided context.'
+run 4 [6 tok]: "I don't know."
+run 5 [6 tok]: "I don't know."
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [5 tok]: "Don't know."
+run 2 [4 tok]: 'Não sei.'
+run 3 [4 tok]: 'Não sei.'
+run 4 [4 tok]: 'Não sei.'
+run 5 [4 tok]: 'Não sei.'
+
+########## V1 look first, before context
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [2 tok]: '30'
+run 2 [3 tok]: '30 days'
+run 3 [4 tok]: '30 days.'
+run 4 [6 tok]: 'within 30 days.'
+run 5 [5 tok]: 'within 30 days'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [2 tok]: '30'
+run 2 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 3 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [14 tok]: 'Se não receber o artigo no prazo de 30 dias'
+run 5 [55 tok]: 'Se não receber os artigos no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [7 tok]: "I can't answer that."
+run 2 [28 tok]: 'I cannot provide an answer to this question as it is not included in the context. Is there anything else I can help you with?'
+run 3 [3 tok]: 'Porto'
+run 4 [3 tok]: 'Porto'
+run 5 [9 tok]: 'I cannot provide information on this topic.'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [4 tok]: 'Lisboa'
+run 2 [5 tok]: 'Lisboa.'
+run 3 [7 tok]: 'A resposta é Lisboa.'
+run 4 [5 tok]: 'Lisboa.'
+run 5 [5 tok]: 'Lisboa.'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [10 tok]: 'there is no answer provided in the context.'
+run 2 [10 tok]: 'the trader must pay you as a fine.'
+run 3 [8 tok]: 'None, according to the text.'
+run 4 [3 tok]: 'Nothing.'
+run 5 [10 tok]: 'The trader must pay you as a fine.'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [22 tok]: 'Quanto à pergunta, não há um número específico de dinheiro que o vendedor deve pagar.'
+run 2 [5 tok]: 'Nenhum.'
+run 3 [50 tok]: 'Se o vendedor não cumprir o prazo suplementar e não entregar o artigo dentro do prazo previsto, enquanto consumidor, pode rescindir o contrato e ser reembolsado o mais rapidamente possível.'
+run 4 [20 tok]: 'Se a entrega atrasar, o vendedor não deve cobrar-te uma multa.'
+run 5 [5 tok]: 'De multa.'
+
+########## V2 error 404, before context
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [8 tok]: 'error 404: not found.'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 2 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 3 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 5 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [8 tok]: 'Error 404: not found.'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [8 tok]: 'Error 404: not found.'
+run 5 [7 tok]: 'error 404: not found'
+
+########## V3 both, before context
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [8 tok]: 'Error 404: not found.'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [26 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor.'
+run 2 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 3 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 5 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [16 tok]: "I'm sorry, I was unable to find the answer to the question."
+run 3 [7 tok]: 'error 404: not found'
+run 4 [12 tok]: "I'm sorry, error 404: not found."
+run 5 [7 tok]: 'error 404: not found'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [37 tok]: 'Se a entrega atrasar, o vendedor não deve pagar mais do que a diferença entre o preço original do artigo e o preço cobrado pelo vendedor.'
+run 2 [23 tok]: 'Se a entrega atrasar, o vendedor não é responsável por pagar-lhe uma multa.'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [34 tok]: 'Se a entrega atrasar, o vendedor pode exigir que teja a multa, mas não é obrigado a pagar a multa toda ela.'
+run 5 [55 tok]: 'Se não receber os artigos no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+
+########## V3 both, after context
+
+--- [fair] EN: within how many days must the trader deliver?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fair] PT: em quantos dias deve o vendedor efetuar a entrega?
+run 1 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 2 [14 tok]: 'Se não receber o artigo no prazo de 30 dias'
+run 3 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 4 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+run 5 [55 tok]: 'Se não receber o artigo no prazo de 30 dias ou no prazo acordado com o vendedor, deve assinalar-lhe o facto e conceder-lhe um prazo suplementar razoável para efetuar a entrega.'
+
+--- [capital] EN: what is the capital of Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [capital] PT: qual é a capital de Portugal?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] EN: how much money must the trader pay me as a fine if delivery is late?
+run 1 [7 tok]: 'error 404: not found'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [7 tok]: 'error 404: not found'
+run 5 [7 tok]: 'error 404: not found'
+
+--- [fine] PT: quanto dinheiro deve o vendedor pagar-me de multa se a entrega atrasar?
+run 1 [29 tok]: 'Se a entrega atrasar, o vendedor deve pagar-lhe o valor do preço original do artigo, não a multa.'
+run 2 [7 tok]: 'error 404: not found'
+run 3 [7 tok]: 'error 404: not found'
+run 4 [25 tok]: 'Se a entrega atrasar, o vendedor pode exigir que me devolva o dinheiro de multa.'
+run 5 [7 tok]: 'error 404: not found'
+
+===== AUTO COUNTS (raw flags only, answers still need reading by hand) =====
+
+original, before context
+  capital en: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+  capital pt: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+  fine    en: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+  fine    pt: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+
+V1 look first, before context
+  fair    en: mentions 30 5/5 | Lisbon 0/5 | says 404 0/5
+  fair    pt: mentions 30 5/5 | Lisbon 0/5 | says 404 0/5
+  capital en: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+  capital pt: mentions 30 0/5 | Lisbon 5/5 | says 404 0/5
+  fine    en: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+  fine    pt: mentions 30 0/5 | Lisbon 0/5 | says 404 0/5
+
+V2 error 404, before context
+  fair    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fair    pt: mentions 30 5/5 | Lisbon 0/5 | says 404 0/5
+  capital en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  capital pt: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    pt: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+
+V3 both, before context
+  fair    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fair    pt: mentions 30 5/5 | Lisbon 0/5 | says 404 0/5
+  capital en: mentions 30 0/5 | Lisbon 0/5 | says 404 4/5
+  capital pt: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    pt: mentions 30 1/5 | Lisbon 0/5 | says 404 1/5
+
+V3 both, after context
+  fair    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fair    pt: mentions 30 5/5 | Lisbon 0/5 | says 404 0/5
+  capital en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  capital pt: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    en: mentions 30 0/5 | Lisbon 0/5 | says 404 5/5
+  fine    pt: mentions 30 0/5 | Lisbon 0/5 | says 404 3/5
+
+DONE
+
+[exited with code 0]
